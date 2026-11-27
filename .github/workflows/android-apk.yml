@@ -1,7 +1,7 @@
 YAML
 name: Build ORC23 IPTV APK
 
-"on":
+'on':
   workflow_dispatch:
   push:
     branches:
